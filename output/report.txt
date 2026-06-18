@@ -1,6 +1,110 @@
 MAULIK ANALYSIS REPORT
 ========================
 
+c1.cpp <--> c2.cpp
+Similarity : 77.07 %
+Risk : HIGH
+
+c1.cpp <--> c3.cpp
+Similarity : 53.82 %
+Risk : MODERATE
+
+c1.cpp <--> c4.cpp
+Similarity : 55.59 %
+Risk : MODERATE
+
+c1.cpp <--> c5.cpp
+Similarity : 49.49 %
+Risk : MODERATE
+
+c1.cpp <--> j1.java
+Similarity : 24.03 %
+Risk : LOW
+
+c1.cpp <--> j2.java
+Similarity : 9.33 %
+Risk : LOW
+
+c1.cpp <--> j4.java
+Similarity : 9.64 %
+Risk : LOW
+
+c1.cpp <--> j5.java
+Similarity : 8.13 %
+Risk : LOW
+
+c1.cpp <--> s1.c
+Similarity : 39.33 %
+Risk : MODERATE
+
+c1.cpp <--> s2.c
+Similarity : 22.20 %
+Risk : LOW
+
+c1.cpp <--> s3.c
+Similarity : 23.51 %
+Risk : LOW
+
+c1.cpp <--> s4.c
+Similarity : 25.80 %
+Risk : LOW
+
+c1.cpp <--> s5.c
+Similarity : 21.49 %
+Risk : LOW
+
+c2.cpp <--> c3.cpp
+Similarity : 53.82 %
+Risk : MODERATE
+
+c2.cpp <--> c4.cpp
+Similarity : 55.59 %
+Risk : MODERATE
+
+c2.cpp <--> c5.cpp
+Similarity : 49.49 %
+Risk : MODERATE
+
+c2.cpp <--> j1.java
+Similarity : 8.84 %
+Risk : LOW
+
+c2.cpp <--> j2.java
+Similarity : 23.53 %
+Risk : LOW
+
+c2.cpp <--> j4.java
+Similarity : 9.64 %
+Risk : LOW
+
+c2.cpp <--> j5.java
+Similarity : 7.68 %
+Risk : LOW
+
+c2.cpp <--> s1.c
+Similarity : 22.19 %
+Risk : LOW
+
+c2.cpp <--> s2.c
+Similarity : 39.76 %
+Risk : MODERATE
+
+c2.cpp <--> s3.c
+Similarity : 23.51 %
+Risk : LOW
+
+c2.cpp <--> s4.c
+Similarity : 25.80 %
+Risk : LOW
+
+c2.cpp <--> s5.c
+Similarity : 21.49 %
+Risk : LOW
+
+c3.cpp <--> c4.cpp
+Similarity : 56.05 %
+Risk : MODERATE
+
 c3.cpp <--> c5.cpp
 Similarity : 65.89 %
 Risk : HIGH
@@ -9,7 +113,255 @@ c3.cpp <--> j1.java
 Similarity : 8.53 %
 Risk : LOW
 
+c3.cpp <--> j2.java
+Similarity : 8.53 %
+Risk : LOW
+
+c3.cpp <--> j4.java
+Similarity : 9.83 %
+Risk : LOW
+
+c3.cpp <--> j5.java
+Similarity : 13.39 %
+Risk : LOW
+
+c3.cpp <--> s1.c
+Similarity : 23.31 %
+Risk : LOW
+
+c3.cpp <--> s2.c
+Similarity : 23.31 %
+Risk : LOW
+
+c3.cpp <--> s3.c
+Similarity : 46.22 %
+Risk : MODERATE
+
+c3.cpp <--> s4.c
+Similarity : 33.63 %
+Risk : MODERATE
+
+c3.cpp <--> s5.c
+Similarity : 29.22 %
+Risk : LOW
+
+c4.cpp <--> c5.cpp
+Similarity : 64.27 %
+Risk : HIGH
+
+c4.cpp <--> j1.java
+Similarity : 8.30 %
+Risk : LOW
+
+c4.cpp <--> j2.java
+Similarity : 8.30 %
+Risk : LOW
+
+c4.cpp <--> j4.java
+Similarity : 33.42 %
+Risk : MODERATE
+
+c4.cpp <--> j5.java
+Similarity : 21.48 %
+Risk : LOW
+
+c4.cpp <--> s1.c
+Similarity : 21.05 %
+Risk : LOW
+
+c4.cpp <--> s2.c
+Similarity : 21.74 %
+Risk : LOW
+
+c4.cpp <--> s3.c
+Similarity : 22.61 %
+Risk : LOW
+
+c4.cpp <--> s4.c
+Similarity : 49.03 %
+Risk : MODERATE
+
+c4.cpp <--> s5.c
+Similarity : 39.07 %
+Risk : MODERATE
+
 c5.cpp <--> j1.java
 Similarity : 11.66 %
 Risk : LOW
+
+c5.cpp <--> j2.java
+Similarity : 11.66 %
+Risk : LOW
+
+c5.cpp <--> j4.java
+Similarity : 30.12 %
+Risk : MODERATE
+
+c5.cpp <--> j5.java
+Similarity : 35.39 %
+Risk : MODERATE
+
+c5.cpp <--> s1.c
+Similarity : 24.23 %
+Risk : LOW
+
+c5.cpp <--> s2.c
+Similarity : 24.18 %
+Risk : LOW
+
+c5.cpp <--> s3.c
+Similarity : 31.67 %
+Risk : MODERATE
+
+c5.cpp <--> s4.c
+Similarity : 50.68 %
+Risk : MODERATE
+
+c5.cpp <--> s5.c
+Similarity : 53.09 %
+Risk : MODERATE
+
+j1.java <--> j2.java
+Similarity : 89.08 %
+Risk : HIGH
+
+j1.java <--> j4.java
+Similarity : 32.31 %
+Risk : MODERATE
+
+j1.java <--> j5.java
+Similarity : 71.84 %
+Risk : HIGH
+
+j1.java <--> s1.c
+Similarity : 16.76 %
+Risk : LOW
+
+j1.java <--> s2.c
+Similarity : 7.41 %
+Risk : LOW
+
+j1.java <--> s3.c
+Similarity : 7.17 %
+Risk : LOW
+
+j1.java <--> s4.c
+Similarity : 8.19 %
+Risk : LOW
+
+j1.java <--> s5.c
+Similarity : 7.45 %
+Risk : LOW
+
+j2.java <--> j4.java
+Similarity : 32.31 %
+Risk : MODERATE
+
+j2.java <--> j5.java
+Similarity : 71.84 %
+Risk : HIGH
+
+j2.java <--> s1.c
+Similarity : 8.04 %
+Risk : LOW
+
+j2.java <--> s2.c
+Similarity : 16.30 %
+Risk : LOW
+
+j2.java <--> s3.c
+Similarity : 7.17 %
+Risk : LOW
+
+j2.java <--> s4.c
+Similarity : 8.19 %
+Risk : LOW
+
+j2.java <--> s5.c
+Similarity : 7.45 %
+Risk : LOW
+
+j4.java <--> j5.java
+Similarity : 38.00 %
+Risk : MODERATE
+
+j4.java <--> s1.c
+Similarity : 6.05 %
+Risk : LOW
+
+j4.java <--> s2.c
+Similarity : 6.17 %
+Risk : LOW
+
+j4.java <--> s3.c
+Similarity : 7.27 %
+Risk : LOW
+
+j4.java <--> s4.c
+Similarity : 31.22 %
+Risk : MODERATE
+
+j4.java <--> s5.c
+Similarity : 23.68 %
+Risk : LOW
+
+j5.java <--> s1.c
+Similarity : 8.98 %
+Risk : LOW
+
+j5.java <--> s2.c
+Similarity : 8.42 %
+Risk : LOW
+
+j5.java <--> s3.c
+Similarity : 12.23 %
+Risk : LOW
+
+j5.java <--> s4.c
+Similarity : 27.81 %
+Risk : LOW
+
+j5.java <--> s5.c
+Similarity : 32.05 %
+Risk : MODERATE
+
+s1.c <--> s2.c
+Similarity : 54.37 %
+Risk : MODERATE
+
+s1.c <--> s3.c
+Similarity : 49.23 %
+Risk : MODERATE
+
+s1.c <--> s4.c
+Similarity : 47.81 %
+Risk : MODERATE
+
+s1.c <--> s5.c
+Similarity : 46.27 %
+Risk : MODERATE
+
+s2.c <--> s3.c
+Similarity : 49.25 %
+Risk : MODERATE
+
+s2.c <--> s4.c
+Similarity : 48.93 %
+Risk : MODERATE
+
+s2.c <--> s5.c
+Similarity : 45.74 %
+Risk : MODERATE
+
+s3.c <--> s4.c
+Similarity : 57.04 %
+Risk : MODERATE
+
+s3.c <--> s5.c
+Similarity : 53.20 %
+Risk : MODERATE
+
+s4.c <--> s5.c
+Similarity : 60.29 %
+Risk : HIGH
 
